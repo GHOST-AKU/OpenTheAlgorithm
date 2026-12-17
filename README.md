@@ -1,4 +1,6 @@
 <p align="center">EST. MMXXVI · OPEN THE ALGORITHM</p>
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
 <h1 align="center">OpenTheAlgorithm</h1>
 <p align="center"><em>A Declaration on the Public Right to Algorithmic Scrutiny</em></p>
 <p align="center">
