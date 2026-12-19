@@ -6,7 +6,7 @@
 <p align="center"><em>A Declaration on the Public Right to Algorithmic Scrutiny</em></p>
 <p align="center">
 <img alt="Status: Draft" src="https://img.shields.io/badge/STATUS-DRAFT-64748b?style=flat-square">
-<img alt="Version 0.1" src="https://img.shields.io/badge/VERSION-0.1-475569?style=flat-square">
+<img alt="Version 0.2" src="https://img.shields.io/badge/VERSION-0.2-475569?style=flat-square">
 <a href="LICENSE"><img alt="CC BY 4.0" src="https://img.shields.io/badge/LICENSE-CC%20BY%204.0-806b45?style=flat-square"></a>
 <img alt="Public access" src="https://img.shields.io/badge/ACCESS-PUBLIC-42685b?style=flat-square">
 </p>
@@ -18,7 +18,7 @@
 
 ## I. Purpose
 
-OpenTheAlgorithm is an independent public initiative advocating mandatory source-code disclosure of commercial recommendation algorithms and publicly distributed alternative recommendation algorithms.
+OpenTheAlgorithm is an independent public initiative advocating mandatory source-code disclosure of commercially deployed algorithms that materially govern information or participation in digital services, including recommendation and content moderation, as well as publicly distributed alternative algorithms.
 
 We seek to establish algorithmic scrutiny as a universal right, rather than a privilege granted at the discretion of commercial operators.
 
@@ -29,10 +29,10 @@ We seek to establish algorithmic scrutiny as a universal right, rather than a pr
 | Openness | Mandatory public source-code disclosure. |
 | Inspectability | Universal access, examination, research, reproduction, and modification. |
 | Verifiability | Correspondence between disclosed and deployed algorithms. |
-| Autonomy | The freedom to disable, modify, and replace recommendation algorithms. |
+| Autonomy | The freedom to disable, modify, and replace algorithms operating upon one's own digital environment. |
 | Privacy | The exclusion of private data from disclosure obligations. |
 | Commercial Rights | The preservation of legitimate intellectual property and commercial exploitation rights. |
-| Accountability | Public scrutiny and narrowly defined security exceptions. |
+| Accountability | Public scrutiny, effective challenge and review, and narrowly defined security exceptions. |
 
 ## III. Documents
 
